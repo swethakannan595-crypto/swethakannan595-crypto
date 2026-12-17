@@ -21,7 +21,7 @@ Feel free to reach out and connect with me:
 
 # 💡 About Me
 
-I am a final-year B.Sc. Information Technology student with a passion for software development, backend engineering, and Artificial Intelligence. Throughout my academic journey, I have maintained a **CGPA of 8.56/10 (85.06% across the first four semesters)** while continuously developing practical software solutions and strengthening my technical expertise.
+I am a final-year B.Sc. Information Technology student with a passion for software development, backend engineering, and Artificial Intelligence. Throughout my academic journey, I have maintained a **CGPA of 8.79/10 (87.09% across the first five semesters)** while continuously developing practical software solutions and strengthening my technical expertise.
 
 My hands-on experience includes building full-stack web applications using **Python, Django, FastAPI, PostgreSQL, and SQLite**, as well as developing AI-powered applications using **Retrieval-Augmented Generation (RAG)**. Through internships in **Python & Django Development** and **SEO & Digital Marketing**, I have gained valuable industry experience in software development, database management, and web technologies.
 
